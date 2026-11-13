@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="archive-layout">
+  <article class="page archive content">
+    <h1>{{ title }}</h1>
+{{ content }}
+
+    <table id="project-table">
+      <tr>
+        <th>project name</th>
+        <th>release/creation date</th>
+        <th>description</th>
+        <th>source code</th>
+        <th>demo (if have)</th>
+      </tr>
+    </table>
+  </article>
+</div>
+<script src="/static/js/projects.js" defer></script>
+{% endblock %}
