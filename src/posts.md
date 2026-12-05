@@ -36,6 +36,12 @@ layout: posts.html
     "title": "building an authoring interface for this blog",
     "url": "/posts/tool.html",
     "excerpt": "recently i made an arg (which i'm not going to show you because it's secret) that enables puzzle authors to communicate with each other and draft puzzles as threads like in slack. deciding that i need to have some type of convenient system to write my blogs instead of hopping on to vscode is probably a good idea..."
+  },
+  {
+    "date": "2026-11-28",
+    "title": "rebuilding a list programming language",
+    "url": "/posts/arsp-re.html",
+    "excerpt": "probably the first ever post to rebuild something. the old arsp was written in python but i abandoned it because i had to work on other stuff. what better way to restart it than to write it in rust? i know some other programming languages written in rust..."
   }
 ]
 </script>
