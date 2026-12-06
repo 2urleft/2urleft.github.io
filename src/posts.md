@@ -46,7 +46,7 @@ layout: posts.html
   {
     "date": "2026-12-06",
     "title": "starting a new series of projects",
-    "url": "/posts/useless-utils.md",
+    "url": "/posts/useless-utils.html",
     "excerpt": "for not posting in so long, i had exams and such. but also because i didn't find anything in particular to write. if you're asking why i didn't pick arsp and zergraph back up, i forgot :((... but i make sure i will in the future..."
   }
 ]
